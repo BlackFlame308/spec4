@@ -1,0 +1,118 @@
+PHP Warning:  'C:\\Windows\\SYSTEM32\\VCRUNTIME140.dll' 14.38 is not compatible with this PHP build linked with 14.44 in Unknown on line 0
+[Sat Sep 27 13:08:38.353214 2025] [:emerg] [pid 5736:tid 408] AH00020: Configuration Failed, exiting
+[Sat Sep 27 13:08:57.857336 2025] [core:warn] [pid 10608:tid 392] AH00098: pid file C:/MyCodes/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+PHP Warning:  'C:\\Windows\\SYSTEM32\\VCRUNTIME140.dll' 14.38 is not compatible with this PHP build linked with 14.44 in Unknown on line 0
+[Sat Sep 27 13:08:57.917390 2025] [:emerg] [pid 10608:tid 392] AH00020: Configuration Failed, exiting
+[Sat Sep 27 13:11:15.430660 2025] [core:warn] [pid 6020:tid 388] AH00098: pid file C:/MyCodes/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+PHP Warning:  'C:\\Windows\\SYSTEM32\\VCRUNTIME140.dll' 14.38 is not compatible with this PHP build linked with 14.44 in Unknown on line 0
+[Sat Sep 27 13:11:15.486603 2025] [:emerg] [pid 6020:tid 388] AH00020: Configuration Failed, exiting
+[Sat Sep 27 13:15:01.953908 2025] [core:warn] [pid 17312:tid 392] AH00098: pid file C:/MyCodes/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+PHP Warning:  'C:\\Windows\\SYSTEM32\\VCRUNTIME140.dll' 14.38 is not compatible with this PHP build linked with 14.44 in Unknown on line 0
+[Sat Sep 27 13:15:02.013972 2025] [:emerg] [pid 17312:tid 392] AH00020: Configuration Failed, exiting
+[Sat Sep 27 13:30:03.854429 2025] [core:warn] [pid 10752:tid 392] AH00098: pid file C:/MyCodes/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+PHP Warning:  'C:\\Windows\\SYSTEM32\\VCRUNTIME140.dll' 14.38 is not compatible with this PHP build linked with 14.44 in Unknown on line 0
+[Sat Sep 27 13:30:03.921238 2025] [:emerg] [pid 10752:tid 392] AH00020: Configuration Failed, exiting
+[Sat Sep 27 13:30:28.129720 2025] [core:warn] [pid 13448:tid 376] AH00098: pid file C:/MyCodes/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+PHP Warning:  'C:\\Windows\\SYSTEM32\\VCRUNTIME140.dll' 14.38 is not compatible with this PHP build linked with 14.44 in Unknown on line 0
+[Sat Sep 27 13:30:28.183658 2025] [:emerg] [pid 13448:tid 376] AH00020: Configuration Failed, exiting
+[Sat Sep 27 13:36:35.990128 2025] [core:warn] [pid 8424:tid 388] AH00098: pid file C:/MyCodes/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+PHP Warning:  'C:\\Windows\\SYSTEM32\\VCRUNTIME140.dll' 14.38 is not compatible with this PHP build linked with 14.44 in Unknown on line 0
+[Sat Sep 27 13:36:36.050124 2025] [:emerg] [pid 8424:tid 388] AH00020: Configuration Failed, exiting
+[Sat Sep 27 13:58:30.901655 2025] [core:warn] [pid 9484:tid 392] AH00098: pid file C:/MyCodes/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sat Sep 27 13:58:30.961911 2025] [mpm_winnt:notice] [pid 9484:tid 392] AH00455: Apache/2.4.65 (Win64) PHP/8.4.12 configured -- resuming normal operations
+[Sat Sep 27 13:58:30.961911 2025] [mpm_winnt:notice] [pid 9484:tid 392] AH00456: Apache Lounge VS17 Server built: Jul 24 2025 14:32:29
+[Sat Sep 27 13:58:30.961911 2025] [core:notice] [pid 9484:tid 392] AH00094: Command line: 'httpd -d C:/MyCodes/apache'
+[Sat Sep 27 13:58:30.977446 2025] [mpm_winnt:notice] [pid 9484:tid 392] AH00418: Parent: Created child process 4816
+Apache server shutdown initiated...
+pm_winnt:notice] [pid 4816:tid 368] AH00354: Child: Starting 64 worker threads.
+[Sat Sep 27 17:21:52.548750 2025] [mpm_winnt:notice] [pid 9484:tid 392] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sat Sep 27 17:21:54.575267 2025] [mpm_winnt:notice] [pid 4816:tid 368] AH00364: Child: All worker threads have exited.
+[Sat Sep 27 17:21:54.635492 2025] [mpm_winnt:notice] [pid 9484:tid 392] AH00430: Parent: Child process 4816 exited successfully.
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::24cb:3563:42cd:79fe. Set the 'ServerName' directive globally to suppress this message
+[Sun Oct 12 21:13:58.756136 2025] [mpm_winnt:notice] [pid 11036:tid 396] AH00455: Apache/2.4.65 (Win64) PHP/8.4.12 configured -- resuming normal operations
+[Sun Oct 12 21:13:58.756136 2025] [mpm_winnt:notice] [pid 11036:tid 396] AH00456: Apache Lounge VS17 Server built: Jul 24 2025 14:32:29
+[Sun Oct 12 21:13:58.756136 2025] [core:notice] [pid 11036:tid 396] AH00094: Command line: 'C:\\MyCodes\\apache\\bin\\httpd.exe -d C:/MyCodes/apache'
+[Sun Oct 12 21:13:58.772474 2025] [mpm_winnt:notice] [pid 11036:tid 396] AH00418: Parent: Created child process 7464
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::24cb:3563:42cd:79fe. Set the 'ServerName' directive globally to suppress this message
+Apache server shutdown initiated...
+ly determine the server's fully qualified domain name, using fe80::24cb:3563:42cd:79fe. Set the 'ServerName' directive globally to suppress this message
+[Sun Oct 12 21:14:00.060109 2025] [mpm_winnt:notice] [pid 7464:tid 396] AH00354: Child: Starting 64 worker threads.
+[Sun Oct 12 21:14:02.056028 2025] [mpm_winnt:notice] [pid 11036:tid 396] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun Oct 12 21:14:04.065835 2025] [mpm_winnt:notice] [pid 7464:tid 396] AH00364: Child: All worker threads have exited.
+[Sun Oct 12 21:14:04.119370 2025] [mpm_winnt:notice] [pid 11036:tid 396] AH00430: Parent: Child process 7464 exited successfully.
+AH00558: httpd: Could not reliably determine the server's fully qualified domain name, using fe80::24cb:3563:42cd:79fe. Set the 'ServerName' directive globally to suppress this message
+[Sun Oct 12 21:14:35.884699 2025] [mpm_winnt:notice] [pid 1720:tid 380] AH00455: Apache/2.4.65 (Win64) PHP/8.4.12 configured -- resuming normal operations
+[Sun Oct 12 21:14:35.884699 2025] [mpm_winnt:notice] [pid 1720:tid 380] AH00456: Apache Lounge VS17 Server built: Jul 24 2025 14:32:29
+[Sun Oct 12 21:14:35.884699 2025] [core:notice] [pid 1720:tid 380] AH00094: Command line: 'httpd -d C:/MyCodes/apache'
+[Sun Oct 12 21:14:35.884699 2025] [mpm_winnt:notice] [pid 1720:tid 380] AH00418: Parent: Created child process 9924
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::24cb:3563:42cd:79fe. Set the 'ServerName' directive globally to suppress this message
+Apache server interrupted...
+ reliably determine the server's fully qualified domain name, using fe80::24cb:3563:42cd:79fe. Set the 'ServerName' directive globally to suppress this message
+[Sun Oct 12 21:14:36.682841 2025] [mpm_winnt:notice] [pid 9924:tid 376] AH00354: Child: Starting 64 worker threads.
+[Sun Oct 12 21:14:44.081879 2025] [mpm_winnt:notice] [pid 1720:tid 380] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+Apache server interrupted...
+[Sun Oct 12 21:14:46.089534 2025] [mpm_winnt:notice] [pid 9924:tid 376] AH00364: Child: All worker threads have exited.
+[Sun Oct 12 21:14:46.137147 2025] [mpm_winnt:notice] [pid 1720:tid 380] AH00430: Parent: Child process 9924 exited successfully.
+AH00558: httpd: Could not reliably determine the server's fully qualified domain name, using fe80::24cb:3563:42cd:79fe. Set the 'ServerName' directive globally to suppress this message
+[Sun Oct 12 21:21:44.967291 2025] [mpm_winnt:notice] [pid 3284:tid 172] AH00455: Apache/2.4.65 (Win64) PHP/8.4.12 configured -- resuming normal operations
+[Sun Oct 12 21:21:44.967291 2025] [mpm_winnt:notice] [pid 3284:tid 172] AH00456: Apache Lounge VS17 Server built: Jul 24 2025 14:32:29
+[Sun Oct 12 21:21:44.967291 2025] [core:notice] [pid 3284:tid 172] AH00094: Command line: 'httpd -d C:/MyCodes/apache'
+[Sun Oct 12 21:21:44.978269 2025] [mpm_winnt:notice] [pid 3284:tid 172] AH00418: Parent: Created child process 13068
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::24cb:3563:42cd:79fe. Set the 'ServerName' directive globally to suppress this message
+Apache server interrupted...
+ reliably determine the server's fully qualified domain name, using fe80::24cb:3563:42cd:79fe. Set the 'ServerName' directive globally to suppress this message
+[Sun Oct 12 21:21:45.981720 2025] [mpm_winnt:notice] [pid 13068:tid 380] AH00354: Child: Starting 64 worker threads.
+[Sun Oct 12 21:25:45.650761 2025] [mpm_winnt:notice] [pid 3284:tid 172] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun Oct 12 21:25:47.677879 2025] [mpm_winnt:notice] [pid 13068:tid 380] AH00364: Child: All worker threads have exited.
+[Sun Oct 12 21:25:47.722868 2025] [mpm_winnt:notice] [pid 3284:tid 172] AH00430: Parent: Child process 13068 exited successfully.
+AH00558: httpd: Could not reliably determine the server's fully qualified domain name, using fe80::24cb:3563:42cd:79fe. Set the 'ServerName' directive globally to suppress this message
+[Sun Oct 12 21:25:54.035066 2025] [mpm_winnt:notice] [pid 9316:tid 368] AH00455: Apache/2.4.65 (Win64) PHP/8.4.12 configured -- resuming normal operations
+[Sun Oct 12 21:25:54.035066 2025] [mpm_winnt:notice] [pid 9316:tid 368] AH00456: Apache Lounge VS17 Server built: Jul 24 2025 14:32:29
+[Sun Oct 12 21:25:54.035066 2025] [core:notice] [pid 9316:tid 368] AH00094: Command line: 'httpd -d C:/MyCodes/apache'
+[Sun Oct 12 21:25:54.035066 2025] [mpm_winnt:notice] [pid 9316:tid 368] AH00418: Parent: Created child process 8840
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::24cb:3563:42cd:79fe. Set the 'ServerName' directive globally to suppress this message
+Apache server interrupted...
+ reliably determine the server's fully qualified domain name, using fe80::24cb:3563:42cd:79fe. Set the 'ServerName' directive globally to suppress this message
+[Sun Oct 12 21:25:54.860232 2025] [mpm_winnt:notice] [pid 8840:tid 376] AH00354: Child: Starting 64 worker threads.
+[Sun Oct 12 21:29:09.150506 2025] [mpm_winnt:notice] [pid 9316:tid 368] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun Oct 12 21:29:11.174510 2025] [mpm_winnt:notice] [pid 8840:tid 376] AH00364: Child: All worker threads have exited.
+[Sun Oct 12 21:29:11.221702 2025] [mpm_winnt:notice] [pid 9316:tid 368] AH00430: Parent: Child process 8840 exited successfully.
+[Sun Oct 12 21:33:26.341263 2025] [mpm_winnt:notice] [pid 9396:tid 424] AH00455: Apache/2.4.65 (Win64) PHP/8.4.12 configured -- resuming normal operations
+[Sun Oct 12 21:33:26.341263 2025] [mpm_winnt:notice] [pid 9396:tid 424] AH00456: Apache Lounge VS17 Server built: Jul 24 2025 14:32:29
+[Sun Oct 12 21:33:26.341263 2025] [core:notice] [pid 9396:tid 424] AH00094: Command line: 'httpd -d C:/MyCodes/apache'
+[Sun Oct 12 21:33:26.356274 2025] [mpm_winnt:notice] [pid 9396:tid 424] AH00418: Parent: Created child process 6276
+Apache server interrupted...
+025] [mpm_winnt:notice] [pid 6276:tid 412] AH00354: Child: Starting 64 worker threads.
+[Sun Oct 12 21:34:32.350078 2025] [mpm_winnt:notice] [pid 9396:tid 424] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun Oct 12 21:34:34.367416 2025] [mpm_winnt:notice] [pid 6276:tid 412] AH00364: Child: All worker threads have exited.
+[Sun Oct 12 21:34:34.412292 2025] [mpm_winnt:notice] [pid 9396:tid 424] AH00430: Parent: Child process 6276 exited successfully.
+[Sun Oct 12 21:34:57.494716 2025] [mpm_winnt:notice] [pid 8636:tid 392] AH00455: Apache/2.4.65 (Win64) PHP/8.4.12 configured -- resuming normal operations
+[Sun Oct 12 21:34:57.494716 2025] [mpm_winnt:notice] [pid 8636:tid 392] AH00456: Apache Lounge VS17 Server built: Jul 24 2025 14:32:29
+[Sun Oct 12 21:34:57.494716 2025] [core:notice] [pid 8636:tid 392] AH00094: Command line: 'httpd -d C:/MyCodes/apache'
+[Sun Oct 12 21:34:57.509717 2025] [mpm_winnt:notice] [pid 8636:tid 392] AH00418: Parent: Created child process 4792
+Apache server interrupted...
+025] [mpm_winnt:notice] [pid 4792:tid 396] AH00354: Child: Starting 64 worker threads.
+[Sun Oct 12 22:35:59.509637 2025] [mpm_winnt:notice] [pid 8636:tid 392] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+Apache server interrupted...
+[Sun Oct 12 22:36:01.538154 2025] [mpm_winnt:notice] [pid 4792:tid 396] AH00364: Child: All worker threads have exited.
+[Sun Oct 12 22:36:01.610301 2025] [mpm_winnt:notice] [pid 8636:tid 392] AH00430: Parent: Child process 4792 exited successfully.
+[Sun Oct 12 22:36:08.641690 2025] [mpm_winnt:notice] [pid 9848:tid 408] AH00455: Apache/2.4.65 (Win64) PHP/8.4.12 configured -- resuming normal operations
+[Sun Oct 12 22:36:08.641690 2025] [mpm_winnt:notice] [pid 9848:tid 408] AH00456: Apache Lounge VS17 Server built: Jul 24 2025 14:32:29
+[Sun Oct 12 22:36:08.641690 2025] [core:notice] [pid 9848:tid 408] AH00094: Command line: 'httpd -d C:/MyCodes/apache'
+[Sun Oct 12 22:36:08.649516 2025] [mpm_winnt:notice] [pid 9848:tid 408] AH00418: Parent: Created child process 8728
+[Sun Oct 12 22:36:09.802839 2025] [mpm_winnt:notice] [pid 8728:tid 136] AH00354: Child: Starting 64 worker threads.
+[Sun Oct 12 23:49:25.082423 2025] [core:warn] [pid 5248:tid 368] AH00098: pid file C:/MyCodes/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sun Oct 12 23:49:25.263772 2025] [mpm_winnt:notice] [pid 5248:tid 368] AH00455: Apache/2.4.65 (Win64) PHP/8.4.12 configured -- resuming normal operations
+[Sun Oct 12 23:49:25.263772 2025] [mpm_winnt:notice] [pid 5248:tid 368] AH00456: Apache Lounge VS17 Server built: Jul 24 2025 14:32:29
+[Sun Oct 12 23:49:25.263772 2025] [core:notice] [pid 5248:tid 368] AH00094: Command line: 'httpd -d C:/MyCodes/apache'
+[Sun Oct 12 23:49:25.282419 2025] [mpm_winnt:notice] [pid 5248:tid 368] AH00418: Parent: Created child process 2320
+Apache server interrupted...
+025] [mpm_winnt:notice] [pid 2320:tid 424] AH00354: Child: Starting 64 worker threads.
+[Mon Oct 13 00:04:28.480493 2025] [mpm_winnt:notice] [pid 5248:tid 368] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+Apache server interrupted...
+[Mon Oct 13 00:04:30.487507 2025] [mpm_winnt:notice] [pid 2320:tid 424] AH00364: Child: All worker threads have exited.
+[Mon Oct 13 00:04:30.540657 2025] [mpm_winnt:notice] [pid 5248:tid 368] AH00430: Parent: Child process 2320 exited successfully.
+[Mon Oct 13 00:04:36.374744 2025] [mpm_winnt:notice] [pid 5792:tid 380] AH00455: Apache/2.4.65 (Win64) PHP/8.4.12 configured -- resuming normal operations
+[Mon Oct 13 00:04:36.374744 2025] [mpm_winnt:notice] [pid 5792:tid 380] AH00456: Apache Lounge VS17 Server built: Jul 24 2025 14:32:29
+[Mon Oct 13 00:04:36.374744 2025] [core:notice] [pid 5792:tid 380] AH00094: Command line: 'httpd -d C:/MyCodes/apache'
+[Mon Oct 13 00:04:36.387012 2025] [mpm_winnt:notice] [pid 5792:tid 380] AH00418: Parent: Created child process 6232
